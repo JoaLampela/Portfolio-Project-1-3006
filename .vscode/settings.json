@@ -56,7 +56,7 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Portfolio-Project-1-3006.sln",
+    "dotnet.defaultSolution": "Portfolio-Project-1-3006.slnx",
     "cSpell.words": [
         "Behaviour",
         "Rigidbody",
