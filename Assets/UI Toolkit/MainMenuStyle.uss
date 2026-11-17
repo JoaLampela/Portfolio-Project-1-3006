@@ -1,42 +1,94 @@
+#MainMenuPanel {
+    display: flex;
+}
+
+#SettingsPanel {
+    display: none;
+}
+
 .menu-background {
-    flex-grow: 1;
-    width: 100%;
-    height: 100%;
-    background-color: #767676;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(118, 118, 118);
     flex-direction: column;
     align-items: center;
     justify-content: center;
 }
 
-.menu-title {
+.menu-screen {
+    width: 320px;
+    max-width: 90%;
     flex-grow: 0;
-    font-size: 48px;
+    flex-shrink: 0;
+    align-items: stretch;
+}
+
+.menu-title {
+    width: 100%;
+    flex-grow: 0;
+    font-size: 42px;
     color: white;
     -unity-text-align: middle-center;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
 }
 
 .menu-panel {
+    width: 100%;
     flex-grow: 0;
     flex-shrink: 0;
-    width: 300px;
-    max-width: 90%;
-    padding: 20px;
-    background-color: #515151;
-    border-radius: 8px;
     flex-direction: column;
+
+    padding: 20px;
+    background-color: rgb(80, 80, 80);
+    border-radius: 8px;
 }
 
-.menu-button {
+.menu-panel Label, .menu-panel Toggle {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.horizontal-container {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.horizontal-container Label {
+    margin-bottom: 0;
+}
+
+.menu-panel Slider {
+    margin-bottom: 16px;
+}
+
+.menu-panel Toggle {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu-panel Toggle .unity-toggle__label {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.menu-panel Button {
     height: 48px;
     margin-bottom: 10px;
-    background-color: #BDBDBD;
-    color: #181818;
+    background-color: rgb(189, 189, 189);
+    color: rgb(24, 24, 24);
     font-size: 18px;
     -unity-text-align: middle-center;
     border-radius: 4px;
 }
 
-.menu-button:hover {
-    background-color: #E0E0E0;
+.menu-panel Button:hover {
+    background-color: rgb(224, 224, 224);
 }
